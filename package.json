@@ -1,0 +1,16 @@
+{
+    "name": "tabelarevamp",
+    "version": "1.0.0",
+    "scripts": {
+        "build": "weweb build",
+        "serve": "weweb serve"
+    },
+    "dependencies": {
+        "@ag-grid-community/locale": "33.2.4",
+        "@phosphor-icons/vue": "^2.2.1",
+        "ag-grid-vue3": "33.2.4"
+    },
+    "devDependencies": {
+        "@weweb/cli": "^3.8.13"
+    }
+}
